@@ -57,8 +57,8 @@ demonstrations are the site itself:
 - Astro 5, static output, hand-written CSS, no framework and no CSS library.
 - Deployed to Azure Static Web Apps at `scotscottmca.com` via an Azure-generated
   GitHub workflow on push to `main`. Preview environments for PRs.
-- An Azure Functions API (`api/`) serves `/api/status`; a scheduled workflow
-  keeps it warm. The site is otherwise fully static.
+- An Azure Functions API (`api/`) serves `/api/status` for the unlisted
+  `/status` page; its warm-up workflow is manual only. The site is otherwise fully static.
 - Content lives in Markdown collections: `posts`, `projects`, `releases`.
 - Google Analytics behind Consent Mode v2 — analytics denied until the visitor
   opts in through vanilla-cookieconsent.

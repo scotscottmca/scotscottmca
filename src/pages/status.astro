@@ -1,4 +1,5 @@
 ---
+// Unlisted: no nav link, noindex, out of the sitemap. Still reachable by URL.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -8,6 +9,7 @@ import { SITE } from '../config';
 <BaseLayout
   title="Is Scott awake?"
   description={`The live awake/asleep status of ${SITE.author}, read from his watch through the Google Health API and drawn on a 24-hour track.`}
+  noindex
 >
   <Header />
   <main class="page">
