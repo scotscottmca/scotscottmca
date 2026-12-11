@@ -40,7 +40,6 @@ export const SOCIAL = [
 export const NAV = [
   { label: 'Posts', href: '/posts', icon: 'file-text' },
   { label: 'Projects', href: '/projects', icon: 'folder-code' },
-  { label: 'Status', href: '/status', icon: 'heart-pulse' },
   { label: 'CV', href: '/cv', icon: 'id-card' },
 ] as const;
 

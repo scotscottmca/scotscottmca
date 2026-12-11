@@ -1,10 +1,9 @@
 name: Keep status API warm
 
-# Pings the status endpoint on a schedule so the Azure SWA managed function
-# stays warm and avoids cold-start delays on the /status page.
+# Pings the status endpoint so the Azure SWA managed function is warm before
+# someone opens the /status page. Manual only: the 5-minute schedule was
+# removed because it used too many Actions minutes, and /status is unlisted.
 on:
-  schedule:
-    - cron: '*/5 * * * *' # every 5 minutes (GitHub may delay under load)
   workflow_dispatch: {}
 
 concurrency:
